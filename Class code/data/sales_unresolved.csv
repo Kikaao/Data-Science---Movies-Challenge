@@ -1,0 +1,11 @@
+order_id,order_date,region,quantity,unit_price,error_reason
+00107,not-a-date,North,3,49.99,order_date: missing or invalid
+00003,2026-06-23,North,19,213.85,Duplicate row
+00002,2026-03-04,South,5,369.55,Duplicate row
+   ,2026-03-15,North,3,49.99,order_id: missing or invalid
+00106,2026-13-01,North,3,49.99,order_date: missing or invalid
+00105,2026-02-30,North,3,49.99,order_date: missing or invalid
+00104,,North,3,49.99,order_date: missing or invalid
+,2026-03-15,North,3,49.99,order_id: missing or invalid
+00108,15/03/2026,North,3,49.99,order_date: missing or invalid
+00001,2026-06-13,North,1,372.07,Duplicate row

@@ -1,0 +1,21 @@
+import pretty_midi
+import matplotlib.pyplot as plt
+
+midi = pretty_midi.PrettyMIDI(rf"src\music\KV331_3_RondoAllaTurca.mid")
+
+plt.figure(figsize=(15, 6))
+
+for instrument in midi.instruments:
+    for note in instrument.notes:
+        plt.plot(
+            [note.start, note.end],
+            [note.pitch, note.pitch],
+            linewidth=3
+        )
+
+plt.xlabel("Time (seconds)")
+plt.ylabel("MIDI pitch")
+plt.title("Mozart - Turkish March")
+plt.xlim(0, 20)
+plt.grid()
+plt.show()

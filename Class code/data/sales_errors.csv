@@ -1,0 +1,27 @@
+order_id,order_date,region,quantity,unit_price,error_reason
+00109,2026-03-15,,3,49.99,region: missing or invalid
+00107,not-a-date,North,3,49.99,order_date: missing or invalid
+00120,2026-03-15,North,inf,49.99,quantity: missing or invalid
+00116,2026-03-15,North,-5,49.99,quantity: must be positive
+00003,2026-06-23,North,19,213.85,Duplicate row
+00117,2026-03-15,North,0,49.99,quantity: must be positive
+00002,2026-03-04,South,5,369.55,Duplicate row
+   ,2026-03-15,North,3,49.99,order_id: missing or invalid
+00106,2026-13-01,North,3,49.99,order_date: missing or invalid
+00122,2026-03-15,North,3,-29.99,unit_price: must be nonnegative
+00105,2026-02-30,North,3,49.99,order_date: missing or invalid
+00110,2026-03-15,Unknown,3,49.99,region: unknown region
+00118,2026-03-15,North,2.5,49.99,quantity: must be an integer
+00114,2026-03-15,123,3,49.99,region: unknown region
+00125,2026-03-15,North,3,"49,99",unit_price: missing or invalid
+00115,2026-03-15,North,,49.99,quantity: missing or invalid
+00123,2026-03-15,North,3,free,unit_price: missing or invalid
+00119,2026-03-15,North,ten,49.99,quantity: missing or invalid
+00104,,North,3,49.99,order_date: missing or invalid
+,2026-03-15,North,3,49.99,order_id: missing or invalid
+00121,2026-03-15,North,3,,unit_price: missing or invalid
+00126,2026-03-15,North,3,inf,unit_price: missing or invalid
+00108,15/03/2026,North,3,49.99,order_date: missing or invalid
+00001,2026-06-13,North,1,372.07,Duplicate row
+00124,2026-03-15,North,3,€49.99,unit_price: missing or invalid
+00111,2026-03-15,Nroth,3,49.99,region: unknown region

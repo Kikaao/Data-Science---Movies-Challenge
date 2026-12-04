@@ -1,0 +1,4 @@
+scenario,quantity_fill,price_fill,total_rows,total_revenue,difference_from_median,difference_percent
+Lower values,4,130.07,119,247494.81999999992,-3529.6800000000803,-1.4061097621945589
+Median values,8,259.51,119,251024.5,0.0,0.0
+Higher values,14,382.905,119,255045.24999999997,4020.749999999971,1.6017360855215212

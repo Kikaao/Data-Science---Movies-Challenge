@@ -1,0 +1,1001 @@
+date,region,latency_ms,incident_id,category,resolution_minutes
+2025-08-14,Central Greece,25.6,1,Hardware,20
+2025-10-19,Crete,22.9,2,Connectivity,91
+2025-06-22,Attica,25.3,3,Hardware,26
+2025-09-16,Crete,24.4,4,Software,90
+2025-08-15,Attica,21.7,5,Hardware,73
+2025-08-08,Attica,32.0,6,Connectivity,23
+2025-12-11,Crete,18.1,7,Software,64
+2025-07-28,Crete,26.6,8,Software,41
+2025-11-24,Peloponnese,23.6,9,Connectivity,21
+2025-01-25,Central Greece,22.8,10,Hardware,10
+2025-04-04,Central Greece,20.4,11,Software,14
+2025-09-05,Peloponnese,30.6,12,Connectivity,20
+2025-03-08,Attica,24.5,13,Software,147
+2025-10-24,Macedonia,31.8,14,Hardware,8
+2025-01-18,Macedonia,15.6,15,Software,49
+2025-10-07,Central Greece,30.2,16,Connectivity,81
+2025-08-13,Peloponnese,31.7,17,Hardware,51
+2025-06-24,Central Greece,24.2,18,Connectivity,83
+2025-12-04,Macedonia,22.8,19,Software,37
+2025-01-27,Attica,29.7,20,Hardware,14
+2025-12-04,Attica,31.4,21,Hardware,26
+2025-09-24,Macedonia,19.7,22,Connectivity,148
+2025-06-03,Crete,30.9,23,Software,51
+2025-03-10,Peloponnese,27.3,24,Connectivity,25
+2025-10-31,Attica,22.7,25,Hardware,16
+2025-10-15,Macedonia,27.1,26,Hardware,10
+2025-06-11,Attica,29.2,27,Connectivity,26
+2025-03-19,Attica,29.4,28,Hardware,69
+2025-09-01,Attica,20.5,29,Software,49
+2025-07-11,Attica,20.1,30,Connectivity,27
+2025-02-25,Central Greece,33.2,31,Software,66
+2025-08-25,Crete,20.6,32,Connectivity,47
+2025-04-02,Crete,22.7,33,Connectivity,98
+2025-09-25,Macedonia,20.6,34,Software,123
+2025-01-05,Central Greece,24.4,35,Software,44
+2025-02-20,Macedonia,14.0,36,Connectivity,23
+2025-05-30,Macedonia,21.5,37,Connectivity,20
+2025-06-21,Central Greece,24.8,38,Connectivity,46
+2025-11-13,Crete,25.9,39,Software,40
+2025-04-05,Crete,29.0,40,Software,32
+2025-08-05,Macedonia,18.0,41,Hardware,51
+2025-04-13,Attica,29.5,42,Software,151
+2025-12-08,Attica,23.9,43,Software,30
+2025-10-27,Crete,21.4,44,Hardware,61
+2025-05-20,Crete,28.2,45,Software,59
+2025-07-15,Attica,16.3,46,Software,49
+2025-12-28,Central Greece,25.5,47,Hardware,44
+2025-02-07,Crete,27.4,48,Software,92
+2025-07-11,Macedonia,19.4,49,Connectivity,26
+2025-05-18,Central Greece,34.7,50,Connectivity,39
+2025-07-11,Macedonia,19.4,51,Hardware,76
+2025-04-23,Macedonia,29.8,52,Connectivity,146
+2025-11-15,Attica,27.2,53,Software,20
+2025-09-11,Macedonia,17.4,54,Software,87
+2025-06-16,Central Greece,23.3,55,Software,44
+2025-11-02,Peloponnese,24.5,56,Software,31
+2025-08-19,Crete,20.3,57,Hardware,29
+2025-10-29,Peloponnese,16.6,58,Software,26
+2025-05-10,Central Greece,27.9,59,Software,120
+2025-01-05,Attica,26.3,60,Software,90
+2025-06-18,Attica,24.4,61,Connectivity,55
+2025-02-03,Central Greece,32.5,62,Hardware,78
+2025-09-17,Macedonia,24.3,63,Connectivity,34
+2025-03-19,Macedonia,33.6,64,Connectivity,48
+2025-05-01,Attica,20.4,65,Hardware,89
+2025-03-05,Attica,20.4,66,Hardware,24
+2025-01-03,Peloponnese,28.1,67,Hardware,76
+2025-02-18,Central Greece,30.1,68,Hardware,63
+2025-06-05,Central Greece,24.0,69,Software,41
+2025-10-01,Crete,28.3,70,Connectivity,67
+2025-04-23,Crete,21.6,71,Software,68
+2025-06-29,Macedonia,26.8,72,Connectivity,25
+2025-09-30,Peloponnese,23.1,73,Connectivity,93
+2025-01-19,Central Greece,25.9,74,Hardware,26
+2025-10-06,Attica,21.3,75,Software,129
+2025-07-11,Attica,20.1,76,Hardware,142
+2025-10-23,Peloponnese,32.1,77,Hardware,126
+2025-10-18,Central Greece,26.6,78,Connectivity,34
+2025-04-12,Peloponnese,33.8,79,Software,74
+2025-06-05,Attica,24.8,80,Connectivity,73
+2025-01-07,Crete,23.9,81,Hardware,29
+2025-02-11,Attica,21.9,82,Hardware,75
+2025-08-09,Crete,30.5,83,Connectivity,91
+2025-11-14,Attica,27.0,84,Software,73
+2025-10-10,Central Greece,23.7,85,Connectivity,100
+2025-07-25,Attica,29.1,86,Connectivity,74
+2025-07-24,Central Greece,30.2,87,Hardware,34
+2025-10-10,Peloponnese,24.7,88,Software,40
+2025-04-24,Attica,30.3,89,Software,56
+2025-08-14,Crete,24.3,90,Software,28
+2025-12-26,Attica,20.0,91,Hardware,3
+2025-10-28,Attica,26.2,92,Connectivity,43
+2025-05-21,Macedonia,21.9,93,Hardware,17
+2025-03-22,Central Greece,22.8,94,Software,37
+2025-05-26,Crete,31.2,95,Hardware,44
+2025-11-12,Crete,22.6,96,Connectivity,61
+2025-02-02,Central Greece,26.0,97,Connectivity,51
+2025-02-10,Central Greece,29.1,98,Software,29
+2025-07-19,Attica,28.9,99,Hardware,118
+2025-02-23,Crete,26.4,100,Connectivity,34
+2025-06-13,Attica,29.5,101,Software,25
+2025-09-16,Crete,24.4,102,Software,86
+2025-04-02,Attica,26.1,103,Hardware,41
+2025-10-25,Attica,21.2,104,Software,59
+2025-12-17,Attica,30.4,105,Connectivity,10
+2025-09-13,Attica,76.1,106,Congestion,249
+2025-07-23,Central Greece,30.9,107,Hardware,36
+2025-12-12,Attica,29.2,108,Connectivity,10
+2025-03-01,Attica,21.1,109,Connectivity,27
+2025-12-16,Peloponnese,30.9,110,Hardware,19
+2025-05-24,Crete,18.4,111,Hardware,27
+2025-12-21,Macedonia,20.1,112,Software,96
+2025-03-09,Macedonia,31.8,113,Hardware,99
+2025-06-25,Peloponnese,24.2,114,Connectivity,154
+2025-08-04,Central Greece,24.2,115,Software,55
+2025-06-08,Central Greece,24.0,116,Connectivity,31
+2025-02-13,Central Greece,22.9,117,Hardware,34
+2025-06-02,Peloponnese,34.6,118,Connectivity,52
+2025-02-07,Macedonia,28.2,119,Connectivity,24
+2025-03-17,Crete,16.7,120,Hardware,170
+2025-04-09,Macedonia,21.5,121,Software,39
+2025-08-01,Crete,29.4,122,Connectivity,57
+2025-08-25,Attica,26.3,123,Software,42
+2025-01-03,Crete,25.6,124,Connectivity,204
+2025-01-13,Crete,31.3,125,Connectivity,58
+2025-04-15,Attica,23.6,126,Software,82
+2025-10-01,Macedonia,21.3,127,Software,43
+2025-08-19,Macedonia,18.7,128,Software,68
+2025-05-10,Macedonia,21.6,129,Connectivity,45
+2025-10-27,Attica,26.3,130,Software,77
+2025-08-06,Central Greece,25.2,131,Connectivity,25
+2025-08-21,Macedonia,29.1,132,Connectivity,202
+2025-11-01,Macedonia,25.8,133,Connectivity,98
+2025-04-29,Macedonia,24.8,134,Software,140
+2025-03-20,Central Greece,31.4,135,Hardware,35
+2025-12-06,Peloponnese,27.8,136,Hardware,162
+2025-03-25,Peloponnese,20.4,137,Software,31
+2025-02-27,Peloponnese,20.8,138,Hardware,131
+2025-03-17,Peloponnese,19.6,139,Connectivity,30
+2025-12-26,Central Greece,24.3,140,Hardware,135
+2025-10-30,Peloponnese,19.2,141,Hardware,276
+2025-02-16,Attica,22.4,142,Software,93
+2025-07-23,Macedonia,26.3,143,Software,61
+2025-01-09,Attica,24.4,144,Hardware,80
+2025-07-30,Central Greece,28.8,145,Hardware,46
+2025-01-27,Crete,33.2,146,Hardware,94
+2025-02-10,Attica,28.6,147,Connectivity,81
+2025-06-05,Crete,28.2,148,Hardware,28
+2025-07-05,Crete,28.8,149,Software,125
+2025-07-31,Central Greece,23.7,150,Software,83
+2025-08-03,Central Greece,21.8,151,Connectivity,37
+2025-04-11,Macedonia,26.8,152,Hardware,110
+2025-03-23,Central Greece,17.1,153,Hardware,9
+2025-11-16,Macedonia,26.1,154,Software,44
+2025-12-17,Central Greece,29.5,155,Connectivity,31
+2025-06-10,Crete,26.7,156,Software,68
+2025-01-20,Peloponnese,27.8,157,Software,95
+2025-05-17,Peloponnese,22.9,158,Software,13
+2025-05-26,Attica,23.3,159,Hardware,177
+2025-11-11,Attica,29.9,160,Software,25
+2025-07-12,Attica,23.4,161,Hardware,144
+2025-12-19,Macedonia,23.1,162,Connectivity,7
+2025-05-03,Macedonia,27.5,163,Software,20
+2025-10-25,Attica,21.2,164,Hardware,26
+2025-05-09,Macedonia,26.9,165,Connectivity,61
+2025-12-25,Macedonia,19.0,166,Software,47
+2025-07-25,Peloponnese,20.6,167,Connectivity,116
+2025-09-06,Central Greece,22.5,168,Connectivity,143
+2025-04-11,Macedonia,26.8,169,Connectivity,45
+2025-06-03,Central Greece,27.3,170,Hardware,83
+2025-03-21,Macedonia,18.2,171,Software,94
+2025-06-24,Attica,18.3,172,Software,0
+2025-06-08,Crete,26.6,173,Software,14
+2025-03-20,Macedonia,32.4,174,Connectivity,47
+2025-02-11,Central Greece,23.5,175,Hardware,5
+2025-07-27,Peloponnese,26.2,176,Hardware,147
+2025-11-12,Macedonia,23.0,177,Hardware,17
+2025-06-28,Central Greece,29.5,178,Hardware,53
+2025-10-24,Crete,23.6,179,Connectivity,47
+2025-12-09,Crete,20.1,180,Connectivity,33
+2025-11-16,Peloponnese,21.0,181,Connectivity,111
+2025-06-22,Peloponnese,22.7,182,Hardware,32
+2025-05-29,Macedonia,26.4,183,Software,34
+2025-09-10,Crete,21.3,184,Hardware,72
+2025-04-23,Peloponnese,28.9,185,Hardware,8
+2025-07-24,Attica,21.3,186,Connectivity,71
+2025-01-20,Attica,19.5,187,Hardware,79
+2025-12-18,Macedonia,21.3,188,Connectivity,66
+2025-04-07,Crete,25.4,189,Connectivity,3
+2025-10-14,Attica,30.5,190,Hardware,46
+2025-02-16,Attica,22.4,191,Connectivity,67
+2025-05-30,Peloponnese,19.7,192,Software,16
+2025-12-02,Peloponnese,19.2,193,Software,24
+2025-08-27,Crete,23.4,194,Connectivity,53
+2025-04-19,Attica,25.0,195,Connectivity,42
+2025-07-31,Crete,24.1,196,Connectivity,10
+2025-04-15,Crete,22.7,197,Hardware,82
+2025-08-25,Peloponnese,25.7,198,Connectivity,77
+2025-12-11,Macedonia,30.9,199,Hardware,73
+2025-09-11,Central Greece,20.0,200,Software,58
+2025-08-10,Crete,18.1,201,Software,58
+2025-12-30,Crete,21.3,202,Connectivity,50
+2025-04-26,Macedonia,13.3,203,Software,29
+2025-05-17,Central Greece,20.7,204,Connectivity,24
+2025-04-22,Central Greece,19.9,205,Hardware,72
+2025-11-16,Macedonia,26.1,206,Software,53
+2025-07-22,Macedonia,28.9,207,Hardware,55
+2025-05-10,Attica,23.6,208,Software,23
+2025-06-09,Attica,28.0,209,Hardware,34
+2025-07-30,Central Greece,28.8,210,Software,8
+2025-11-25,Peloponnese,17.1,211,Hardware,27
+2025-11-12,Crete,22.6,212,Hardware,100
+2025-09-30,Peloponnese,23.1,213,Hardware,2
+2025-12-31,Central Greece,23.3,214,Hardware,38
+2025-09-28,Crete,25.9,215,Connectivity,66
+2025-11-29,Peloponnese,26.5,216,Hardware,35
+2025-11-02,Crete,25.1,217,Connectivity,24
+2025-10-02,Central Greece,25.3,218,Hardware,119
+2025-10-27,Central Greece,26.8,219,Connectivity,27
+2025-09-08,Crete,23.6,220,Hardware,76
+2025-02-07,Crete,27.4,221,Software,15
+2025-09-07,Peloponnese,27.1,222,Hardware,39
+2025-10-09,Peloponnese,19.2,223,Connectivity,14
+2025-10-08,Attica,23.1,224,Connectivity,23
+2025-09-19,Central Greece,24.2,225,Connectivity,91
+2025-05-07,Macedonia,28.6,226,Hardware,200
+2025-05-06,Macedonia,32.7,227,Hardware,14
+2025-07-14,Macedonia,27.0,228,Hardware,34
+2025-12-20,Peloponnese,24.0,229,Hardware,101
+2025-09-14,Macedonia,20.3,230,Connectivity,77
+2025-10-04,Macedonia,28.5,231,Hardware,66
+2025-05-22,Crete,20.6,232,Connectivity,14
+2025-10-23,Crete,24.9,233,Connectivity,29
+2025-10-14,Crete,30.7,234,Hardware,42
+2025-05-10,Peloponnese,28.6,235,Hardware,149
+2025-03-05,Macedonia,22.6,236,Software,66
+2025-12-07,Attica,22.6,237,Hardware,54
+2025-09-07,Peloponnese,27.1,238,Hardware,28
+2025-09-09,Macedonia,24.8,239,Hardware,5
+2025-05-17,Peloponnese,22.9,240,Software,64
+2025-05-13,Peloponnese,27.5,241,Connectivity,27
+2025-10-07,Macedonia,24.6,242,Software,111
+2025-12-06,Attica,31.8,243,Software,30
+2025-11-23,Central Greece,26.8,244,Connectivity,26
+2025-10-27,Attica,26.3,245,Hardware,50
+2025-09-09,Central Greece,30.0,246,Software,105
+2025-12-10,Attica,18.3,247,Hardware,20
+2025-08-16,Central Greece,28.1,248,Hardware,52
+2025-11-01,Attica,32.5,249,Software,49
+2025-03-30,Central Greece,17.8,250,Software,19
+2025-04-23,Peloponnese,28.9,251,Hardware,67
+2025-09-16,Central Greece,29.4,252,Hardware,79
+2025-11-03,Peloponnese,29.2,253,Connectivity,157
+2025-10-09,Crete,28.4,254,Software,33
+2025-10-10,Attica,26.9,255,Connectivity,91
+2025-08-16,Central Greece,28.1,256,Connectivity,26
+2025-11-24,Central Greece,29.1,257,Software,12
+2025-11-26,Peloponnese,16.0,258,Hardware,52
+2025-07-10,Central Greece,18.0,259,Software,56
+2025-08-09,Crete,30.5,260,Connectivity,14
+2025-05-20,Peloponnese,23.2,261,Hardware,137
+2025-01-23,Macedonia,25.4,262,Connectivity,102
+2025-01-01,Central Greece,28.3,263,Software,77
+2025-05-09,Central Greece,25.2,264,Connectivity,218
+2025-02-13,Crete,25.0,265,Hardware,48
+2025-11-14,Crete,21.9,266,Connectivity,35
+2025-06-20,Crete,18.4,267,Hardware,27
+2025-12-18,Crete,26.5,268,Hardware,84
+2025-09-07,Peloponnese,27.1,269,Hardware,33
+2025-03-18,Crete,26.2,270,Software,42
+2025-10-13,Central Greece,27.9,271,Software,40
+2025-11-29,Central Greece,25.8,272,Connectivity,79
+2025-08-19,Peloponnese,20.8,273,Hardware,23
+2025-08-04,Central Greece,24.2,274,Hardware,62
+2025-12-08,Macedonia,25.5,275,Software,35
+2025-05-26,Crete,31.2,276,Connectivity,19
+2025-12-06,Attica,31.8,277,Software,36
+2025-12-13,Peloponnese,23.6,278,Connectivity,78
+2025-10-15,Crete,21.9,279,Connectivity,145
+2025-02-19,Central Greece,26.3,280,Connectivity,15
+2025-06-17,Attica,25.3,281,Software,54
+2025-10-20,Macedonia,25.4,282,Connectivity,46
+2025-02-10,Macedonia,26.1,283,Connectivity,72
+2025-08-30,Macedonia,30.3,284,Software,239
+2025-01-25,Macedonia,28.0,285,Software,79
+2025-03-22,Attica,24.2,286,Hardware,67
+2025-06-03,Central Greece,27.3,287,Connectivity,3
+2025-02-28,Peloponnese,24.0,288,Software,44
+2025-02-25,Crete,23.9,289,Connectivity,61
+2025-06-26,Peloponnese,21.6,290,Hardware,29
+2025-11-23,Peloponnese,26.7,291,Software,98
+2025-02-09,Macedonia,26.5,292,Connectivity,75
+2025-07-16,Central Greece,21.1,293,Hardware,29
+2025-11-03,Crete,29.0,294,Connectivity,26
+2025-05-31,Central Greece,20.7,295,Connectivity,11
+2025-01-29,Peloponnese,22.5,296,Software,39
+2025-05-02,Peloponnese,25.7,297,Hardware,50
+2025-09-02,Crete,22.1,298,Software,128
+2025-08-18,Macedonia,35.0,299,Software,9
+2025-02-07,Central Greece,28.2,300,Software,53
+2025-09-27,Crete,21.5,301,Connectivity,38
+2025-04-03,Peloponnese,17.6,302,Hardware,36
+2025-10-02,Macedonia,21.1,303,Connectivity,12
+2025-12-25,Crete,27.1,304,Hardware,95
+2025-05-12,Crete,24.9,305,Connectivity,55
+2025-06-02,Peloponnese,34.6,306,Software,52
+2025-07-10,Crete,24.5,307,Software,72
+2025-03-22,Macedonia,25.4,308,Software,63
+2025-10-01,Crete,28.3,309,Software,36
+2025-11-03,Crete,29.0,310,Software,50
+2025-01-30,Central Greece,25.8,311,Connectivity,25
+2025-08-23,Central Greece,33.1,312,Connectivity,34
+2025-06-22,Peloponnese,22.7,313,Connectivity,96
+2025-12-13,Crete,23.4,314,Connectivity,27
+2025-04-08,Peloponnese,34.5,315,Connectivity,35
+2025-07-05,Peloponnese,17.4,316,Connectivity,149
+2025-11-29,Peloponnese,26.5,317,Connectivity,80
+2025-04-21,Attica,31.3,318,Hardware,23
+2025-03-09,Macedonia,31.8,319,Software,108
+2025-06-24,Central Greece,24.2,320,Connectivity,93
+2025-05-09,Attica,26.0,321,Connectivity,150
+2025-12-27,Macedonia,27.6,322,Software,64
+2025-04-05,Macedonia,26.9,323,Hardware,87
+2025-01-31,Attica,24.5,324,Hardware,40
+2025-10-15,Peloponnese,20.2,325,Hardware,28
+2025-09-22,Central Greece,26.6,326,Software,11
+2025-11-23,Crete,29.2,327,Software,85
+2025-02-22,Macedonia,19.9,328,Connectivity,50
+2025-12-24,Macedonia,27.0,329,Connectivity,35
+2025-01-29,Peloponnese,22.5,330,Software,117
+2025-03-11,Attica,16.5,331,Software,45
+2025-05-05,Peloponnese,30.3,332,Connectivity,8
+2025-07-23,Central Greece,30.9,333,Connectivity,7
+2025-11-16,Attica,30.2,334,Hardware,7
+2025-06-26,Attica,22.9,335,Connectivity,69
+2025-01-01,Central Greece,28.3,336,Connectivity,32
+2025-06-29,Central Greece,23.6,337,Connectivity,36
+2025-09-23,Macedonia,25.5,338,Software,25
+2025-02-20,Peloponnese,25.8,339,Hardware,31
+2025-12-02,Attica,24.0,340,Connectivity,61
+2025-04-01,Macedonia,28.1,341,Hardware,157
+2025-08-01,Attica,27.9,342,Hardware,50
+2025-08-25,Peloponnese,25.7,343,Software,66
+2025-07-22,Crete,25.6,344,Software,102
+2025-01-02,Peloponnese,27.5,345,Software,6
+2025-09-09,Central Greece,30.0,346,Connectivity,13
+2025-08-13,Macedonia,24.8,347,Connectivity,8
+2025-12-03,Macedonia,21.4,348,Software,86
+2025-06-13,Attica,29.5,349,Hardware,50
+2025-02-11,Macedonia,18.1,350,Software,34
+2025-08-19,Crete,20.3,351,Connectivity,93
+2025-03-22,Peloponnese,32.2,352,Connectivity,193
+2025-01-31,Central Greece,32.5,353,Software,41
+2025-01-11,Peloponnese,28.8,354,Software,85
+2025-08-17,Peloponnese,23.0,355,Connectivity,163
+2025-12-06,Central Greece,21.8,356,Hardware,15
+2025-05-06,Macedonia,32.7,357,Software,23
+2025-04-28,Central Greece,24.5,358,Hardware,42
+2025-11-26,Peloponnese,16.0,359,Connectivity,84
+2025-10-16,Peloponnese,20.4,360,Software,50
+2025-10-17,Attica,20.3,361,Connectivity,46
+2025-01-21,Peloponnese,25.7,362,Software,29
+2025-02-20,Peloponnese,25.8,363,Hardware,8
+2025-09-08,Attica,23.0,364,Connectivity,66
+2025-08-16,Attica,23.4,365,Connectivity,27
+2025-04-12,Crete,27.8,366,Software,58
+2025-10-27,Central Greece,26.8,367,Software,32
+2025-01-20,Peloponnese,27.8,368,Software,59
+2025-01-31,Macedonia,20.8,369,Connectivity,102
+2025-07-02,Peloponnese,21.4,370,Connectivity,51
+2025-06-25,Macedonia,24.8,371,Hardware,58
+2025-03-09,Macedonia,31.8,372,Software,32
+2025-12-12,Crete,17.5,373,Connectivity,80
+2025-06-14,Central Greece,18.8,374,Connectivity,7
+2025-08-26,Central Greece,26.8,375,Hardware,12
+2025-12-15,Peloponnese,28.2,376,Software,34
+2025-07-11,Central Greece,32.8,377,Hardware,40
+2025-12-07,Crete,21.2,378,Software,83
+2025-02-02,Attica,24.4,379,Software,23
+2025-11-17,Peloponnese,23.2,380,Software,48
+2025-06-10,Attica,20.9,381,Software,58
+2025-03-21,Macedonia,18.2,382,Software,148
+2025-09-18,Attica,71.8,383,Congestion,161
+2025-06-13,Attica,29.5,384,Hardware,30
+2025-11-02,Macedonia,34.6,385,Connectivity,143
+2025-10-11,Attica,24.7,386,Hardware,41
+2025-08-20,Peloponnese,25.1,387,Hardware,84
+2025-09-01,Peloponnese,25.0,388,Hardware,8
+2025-03-22,Attica,24.2,389,Hardware,37
+2025-05-08,Crete,26.7,390,Software,97
+2025-07-31,Central Greece,23.7,391,Connectivity,101
+2025-05-18,Macedonia,17.9,392,Software,45
+2025-04-02,Crete,22.7,393,Connectivity,52
+2025-07-10,Crete,24.5,394,Connectivity,38
+2025-04-04,Crete,18.9,395,Software,135
+2025-10-07,Peloponnese,25.9,396,Connectivity,42
+2025-07-29,Attica,27.7,397,Hardware,47
+2025-05-30,Crete,24.0,398,Connectivity,217
+2025-12-05,Peloponnese,22.8,399,Connectivity,86
+2025-01-08,Macedonia,22.6,400,Software,33
+2025-02-15,Crete,26.6,401,Hardware,37
+2025-10-05,Peloponnese,25.0,402,Hardware,28
+2025-04-23,Macedonia,29.8,403,Software,54
+2025-03-29,Macedonia,23.5,404,Software,19
+2025-12-26,Crete,20.1,405,Connectivity,5
+2025-09-19,Central Greece,24.2,406,Hardware,55
+2025-01-06,Central Greece,20.7,407,Connectivity,69
+2025-02-15,Attica,24.1,408,Software,43
+2025-09-18,Attica,71.8,409,Congestion,173
+2025-06-09,Macedonia,19.1,410,Software,101
+2025-11-23,Macedonia,18.8,411,Connectivity,101
+2025-02-26,Peloponnese,17.6,412,Hardware,40
+2025-06-25,Peloponnese,24.2,413,Software,85
+2025-07-11,Crete,27.4,414,Connectivity,44
+2025-10-28,Crete,27.7,415,Software,27
+2025-04-01,Macedonia,28.1,416,Connectivity,56
+2025-07-23,Crete,29.0,417,Software,51
+2025-06-13,Attica,29.5,418,Connectivity,130
+2025-05-12,Peloponnese,24.7,419,Connectivity,36
+2025-11-04,Crete,24.9,420,Connectivity,54
+2025-04-20,Central Greece,16.5,421,Hardware,76
+2025-09-01,Attica,20.5,422,Connectivity,86
+2025-08-03,Macedonia,29.3,423,Software,135
+2025-11-04,Attica,23.2,424,Connectivity,22
+2025-01-04,Central Greece,21.8,425,Software,32
+2025-08-28,Attica,25.9,426,Software,23
+2025-09-06,Peloponnese,26.5,427,Connectivity,75
+2025-02-01,Macedonia,22.3,428,Connectivity,67
+2025-04-06,Central Greece,28.1,429,Hardware,63
+2025-08-02,Crete,24.1,430,Connectivity,38
+2025-10-07,Central Greece,30.2,431,Hardware,62
+2025-04-14,Macedonia,31.3,432,Connectivity,206
+2025-01-20,Peloponnese,27.8,433,Connectivity,87
+2025-12-20,Peloponnese,24.0,434,Hardware,44
+2025-08-01,Attica,27.9,435,Hardware,27
+2025-02-25,Crete,23.9,436,Connectivity,130
+2025-10-02,Macedonia,21.1,437,Software,31
+2025-04-10,Central Greece,26.2,438,Connectivity,57
+2025-03-02,Central Greece,29.2,439,Software,51
+2025-02-06,Attica,26.8,440,Hardware,58
+2025-05-02,Central Greece,26.5,441,Software,50
+2025-08-13,Macedonia,24.8,442,Software,38
+2025-05-20,Crete,28.2,443,Software,53
+2025-07-18,Macedonia,22.4,444,Connectivity,93
+2025-08-16,Crete,31.5,445,Hardware,20
+2025-02-08,Attica,37.3,446,Hardware,44
+2025-02-20,Macedonia,14.0,447,Software,34
+2025-07-16,Attica,27.8,448,Connectivity,61
+2025-07-05,Macedonia,22.8,449,Connectivity,140
+2025-08-25,Crete,20.6,450,Hardware,53
+2025-09-13,Crete,26.6,451,Software,44
+2025-09-27,Central Greece,19.9,452,Hardware,53
+2025-01-26,Macedonia,21.6,453,Software,65
+2025-01-04,Macedonia,26.5,454,Connectivity,74
+2025-12-30,Central Greece,26.3,455,Hardware,72
+2025-12-18,Peloponnese,21.6,456,Software,11
+2025-04-24,Attica,30.3,457,Hardware,179
+2025-04-24,Crete,22.4,458,Connectivity,63
+2025-09-27,Central Greece,19.9,459,Hardware,35
+2025-05-18,Attica,23.5,460,Connectivity,52
+2025-12-30,Attica,24.2,461,Connectivity,24
+2025-05-06,Attica,24.2,462,Software,96
+2025-09-20,Central Greece,25.3,463,Hardware,37
+2025-06-20,Peloponnese,17.7,464,Software,20
+2025-12-04,Central Greece,17.5,465,Connectivity,111
+2025-07-12,Central Greece,20.3,466,Software,34
+2025-11-29,Macedonia,23.2,467,Hardware,97
+2025-01-31,Crete,26.1,468,Software,6
+2025-04-08,Crete,28.5,469,Hardware,10
+2025-10-09,Crete,28.4,470,Connectivity,42
+2025-06-06,Crete,23.5,471,Connectivity,36
+2025-08-14,Macedonia,18.4,472,Software,9
+2025-10-11,Central Greece,25.3,473,Software,93
+2025-02-19,Attica,30.4,474,Software,95
+2025-08-28,Crete,27.0,475,Software,209
+2025-08-01,Macedonia,26.9,476,Software,24
+2025-10-28,Attica,26.2,477,Connectivity,29
+2025-12-08,Attica,23.9,478,Connectivity,59
+2025-06-01,Peloponnese,25.7,479,Software,35
+2025-04-18,Macedonia,22.9,480,Software,73
+2025-07-04,Attica,24.7,481,Connectivity,158
+2025-03-23,Macedonia,23.4,482,Hardware,87
+2025-04-15,Crete,22.7,483,Software,14
+2025-06-15,Macedonia,22.6,484,Hardware,91
+2025-11-02,Crete,25.1,485,Hardware,50
+2025-06-30,Macedonia,16.2,486,Software,93
+2025-01-08,Attica,23.1,487,Software,4
+2025-05-17,Crete,27.5,488,Hardware,54
+2025-01-04,Crete,22.5,489,Hardware,89
+2025-03-06,Attica,27.2,490,Software,94
+2025-12-26,Crete,20.1,491,Connectivity,41
+2025-04-13,Central Greece,21.3,492,Software,86
+2025-03-21,Crete,28.1,493,Software,28
+2025-05-11,Peloponnese,24.1,494,Connectivity,78
+2025-07-14,Central Greece,17.1,495,Software,28
+2025-04-05,Attica,23.0,496,Connectivity,34
+2025-08-22,Central Greece,29.7,497,Connectivity,19
+2025-08-12,Attica,22.5,498,Connectivity,146
+2025-10-03,Macedonia,19.0,499,Hardware,34
+2025-06-16,Peloponnese,26.4,500,Hardware,19
+2025-12-31,Peloponnese,25.2,501,Hardware,129
+2025-05-26,Central Greece,24.4,502,Hardware,47
+2025-06-20,Peloponnese,17.7,503,Software,58
+2025-01-11,Attica,21.9,504,Hardware,24
+2025-12-04,Peloponnese,22.3,505,Hardware,70
+2025-12-11,Central Greece,22.4,506,Software,8
+2025-04-25,Crete,19.0,507,Software,50
+2025-08-31,Peloponnese,25.2,508,Software,46
+2025-08-18,Peloponnese,20.5,509,Connectivity,35
+2025-01-30,Crete,27.0,510,Software,78
+2025-03-04,Peloponnese,31.5,511,Hardware,112
+2025-04-24,Crete,22.4,512,Connectivity,20
+2025-10-01,Attica,25.3,513,Connectivity,17
+2025-03-02,Crete,22.2,514,Software,151
+2025-12-10,Attica,18.3,515,Hardware,40
+2025-05-17,Central Greece,20.7,516,Connectivity,12
+2025-06-17,Macedonia,21.7,517,Hardware,34
+2025-12-28,Central Greece,25.5,518,Connectivity,7
+2025-08-04,Macedonia,28.9,519,Connectivity,52
+2025-07-20,Macedonia,24.9,520,Software,160
+2025-03-30,Peloponnese,28.2,521,Connectivity,272
+2025-05-03,Macedonia,27.5,522,Software,58
+2025-07-18,Macedonia,22.4,523,Software,40
+2025-02-22,Peloponnese,28.8,524,Hardware,43
+2025-08-04,Central Greece,24.2,525,Hardware,9
+2025-11-16,Attica,30.2,526,Hardware,71
+2025-07-20,Peloponnese,22.0,527,Hardware,140
+2025-11-25,Peloponnese,17.1,528,Software,16
+2025-01-01,Crete,30.1,529,Hardware,59
+2025-08-14,Central Greece,25.6,530,Hardware,17
+2025-09-01,Crete,31.9,531,Connectivity,23
+2025-06-04,Peloponnese,19.6,532,Software,128
+2025-06-25,Central Greece,26.0,533,Software,34
+2025-07-18,Central Greece,17.7,534,Connectivity,49
+2025-06-26,Peloponnese,21.6,535,Software,24
+2025-10-02,Peloponnese,32.7,536,Connectivity,83
+2025-01-10,Central Greece,18.6,537,Software,45
+2025-06-23,Central Greece,22.1,538,Hardware,35
+2025-06-14,Macedonia,26.0,539,Connectivity,51
+2025-07-07,Attica,26.0,540,Hardware,43
+2025-05-12,Attica,19.8,541,Connectivity,56
+2025-02-23,Peloponnese,21.3,542,Connectivity,26
+2025-03-15,Crete,24.3,543,Hardware,39
+2025-05-08,Attica,18.6,544,Connectivity,30
+2025-08-14,Crete,24.3,545,Software,63
+2025-12-05,Peloponnese,22.8,546,Software,41
+2025-12-03,Macedonia,21.4,547,Connectivity,46
+2025-05-12,Central Greece,22.6,548,Software,25
+2025-01-24,Crete,26.5,549,Software,68
+2025-06-16,Attica,23.7,550,Software,59
+2025-12-29,Attica,29.3,551,Hardware,65
+2025-11-22,Macedonia,19.4,552,Hardware,21
+2025-08-05,Central Greece,17.6,553,Hardware,36
+2025-10-01,Crete,28.3,554,Hardware,105
+2025-05-29,Attica,27.8,555,Hardware,73
+2025-10-27,Macedonia,24.0,556,Connectivity,13
+2025-01-24,Central Greece,24.2,557,Connectivity,24
+2025-06-08,Attica,24.2,558,Connectivity,44
+2025-08-19,Attica,22.2,559,Connectivity,62
+2025-10-11,Central Greece,25.3,560,Software,95
+2025-07-22,Macedonia,28.9,561,Hardware,83
+2025-11-29,Crete,19.8,562,Hardware,12
+2025-08-05,Central Greece,17.6,563,Hardware,54
+2025-05-07,Peloponnese,26.4,564,Software,32
+2025-04-13,Macedonia,26.4,565,Connectivity,55
+2025-12-21,Crete,21.0,566,Software,81
+2025-06-10,Central Greece,29.9,567,Connectivity,52
+2025-08-12,Crete,26.4,568,Hardware,7
+2025-11-29,Central Greece,25.8,569,Hardware,121
+2025-08-17,Central Greece,20.9,570,Hardware,28
+2025-04-22,Crete,28.1,571,Software,115
+2025-11-21,Crete,27.2,572,Software,83
+2025-04-08,Macedonia,17.5,573,Hardware,82
+2025-09-10,Attica,71.8,574,Congestion,185
+2025-06-29,Central Greece,23.6,575,Connectivity,19
+2025-09-17,Attica,65.7,576,Congestion,141
+2025-08-31,Macedonia,25.3,577,Hardware,32
+2025-05-21,Peloponnese,31.4,578,Hardware,7
+2025-10-22,Attica,28.1,579,Hardware,34
+2025-04-27,Attica,32.0,580,Connectivity,38
+2025-06-07,Crete,19.8,581,Hardware,70
+2025-06-22,Attica,25.3,582,Hardware,8
+2025-02-19,Central Greece,26.3,583,Hardware,119
+2025-08-08,Crete,21.5,584,Software,16
+2025-01-31,Peloponnese,25.3,585,Software,103
+2025-12-02,Crete,27.9,586,Connectivity,37
+2025-10-19,Peloponnese,28.3,587,Hardware,11
+2025-07-19,Central Greece,18.5,588,Connectivity,109
+2025-08-10,Crete,18.1,589,Connectivity,96
+2025-05-20,Central Greece,31.8,590,Software,81
+2025-09-19,Peloponnese,25.1,591,Connectivity,26
+2025-09-06,Peloponnese,26.5,592,Connectivity,81
+2025-08-07,Macedonia,27.9,593,Hardware,52
+2025-08-03,Attica,20.4,594,Hardware,54
+2025-07-21,Peloponnese,24.0,595,Hardware,75
+2025-01-19,Peloponnese,25.7,596,Software,28
+2025-12-21,Peloponnese,20.7,597,Connectivity,133
+2025-07-11,Macedonia,19.4,598,Hardware,96
+2025-07-22,Central Greece,17.9,599,Software,26
+2025-04-01,Macedonia,28.1,600,Connectivity,38
+2025-09-03,Macedonia,23.8,601,Hardware,36
+2025-07-02,Central Greece,25.6,602,Hardware,8
+2025-02-13,Macedonia,23.4,603,Connectivity,81
+2025-04-05,Peloponnese,16.9,604,Hardware,149
+2025-03-28,Central Greece,21.5,605,Hardware,45
+2025-03-10,Attica,27.6,606,Connectivity,63
+2025-04-21,Attica,31.3,607,Connectivity,20
+2025-11-24,Attica,25.0,608,Software,100
+2025-09-20,Macedonia,22.1,609,Software,35
+2025-09-13,Macedonia,15.4,610,Hardware,40
+2025-12-18,Macedonia,21.3,611,Software,61
+2025-03-13,Central Greece,22.8,612,Software,78
+2025-01-05,Macedonia,25.6,613,Connectivity,36
+2025-12-24,Attica,27.4,614,Hardware,63
+2025-04-15,Central Greece,26.2,615,Software,5
+2025-12-23,Central Greece,26.4,616,Hardware,117
+2025-08-13,Peloponnese,31.7,617,Hardware,50
+2025-06-10,Central Greece,29.9,618,Connectivity,82
+2025-08-29,Peloponnese,31.0,619,Software,146
+2025-09-07,Central Greece,21.7,620,Hardware,84
+2025-06-02,Central Greece,21.9,621,Connectivity,14
+2025-12-03,Macedonia,21.4,622,Hardware,80
+2025-03-30,Central Greece,17.8,623,Hardware,41
+2025-11-23,Central Greece,26.8,624,Software,14
+2025-06-03,Peloponnese,21.1,625,Software,122
+2025-07-23,Attica,22.0,626,Connectivity,107
+2025-09-27,Peloponnese,28.0,627,Connectivity,22
+2025-04-14,Attica,22.4,628,Software,66
+2025-07-27,Crete,20.2,629,Hardware,120
+2025-06-08,Central Greece,24.0,630,Connectivity,70
+2025-03-09,Attica,28.0,631,Hardware,72
+2025-12-23,Macedonia,25.0,632,Software,64
+2025-02-21,Macedonia,32.0,633,Hardware,29
+2025-04-10,Central Greece,26.2,634,Software,54
+2025-06-29,Attica,23.8,635,Software,66
+2025-02-01,Crete,22.9,636,Connectivity,71
+2025-10-27,Peloponnese,24.9,637,Connectivity,131
+2025-06-20,Central Greece,32.9,638,Software,17
+2025-12-04,Macedonia,22.8,639,Connectivity,85
+2025-05-18,Crete,18.3,640,Connectivity,13
+2025-12-06,Peloponnese,27.8,641,Connectivity,48
+2025-03-17,Crete,16.7,642,Connectivity,58
+2025-11-10,Peloponnese,27.0,643,Connectivity,47
+2025-07-11,Central Greece,32.8,644,Hardware,50
+2025-05-19,Attica,26.1,645,Software,18
+2025-10-18,Attica,22.2,646,Software,72
+2025-11-24,Central Greece,29.1,647,Software,40
+2025-09-16,Central Greece,29.4,648,Hardware,61
+2025-11-17,Attica,24.3,649,Hardware,17
+2025-10-16,Attica,21.6,650,Software,12
+2025-08-27,Central Greece,23.5,651,Hardware,68
+2025-08-02,Central Greece,29.1,652,Hardware,52
+2025-11-12,Crete,22.6,653,Software,38
+2025-02-26,Crete,21.5,654,Software,37
+2025-03-21,Central Greece,23.1,655,Hardware,84
+2025-01-03,Central Greece,24.9,656,Hardware,134
+2025-11-23,Attica,28.1,657,Software,63
+2025-09-23,Attica,68.6,658,Congestion,198
+2025-09-13,Central Greece,22.3,659,Software,100
+2025-04-10,Peloponnese,29.0,660,Connectivity,34
+2025-05-31,Peloponnese,27.1,661,Hardware,18
+2025-01-07,Crete,23.9,662,Connectivity,19
+2025-05-26,Central Greece,24.4,663,Software,74
+2025-06-19,Peloponnese,23.4,664,Connectivity,11
+2025-01-18,Crete,28.9,665,Connectivity,101
+2025-06-05,Attica,24.8,666,Connectivity,52
+2025-05-01,Crete,25.0,667,Software,42
+2025-07-13,Crete,27.1,668,Hardware,143
+2025-11-22,Attica,24.2,669,Software,130
+2025-07-24,Central Greece,30.2,670,Connectivity,52
+2025-03-25,Macedonia,28.9,671,Software,138
+2025-01-23,Crete,23.6,672,Hardware,81
+2025-05-04,Central Greece,24.3,673,Hardware,130
+2025-09-01,Crete,31.9,674,Connectivity,51
+2025-06-15,Attica,27.7,675,Software,71
+2025-11-01,Crete,24.1,676,Connectivity,11
+2025-11-26,Crete,23.8,677,Hardware,17
+2025-10-31,Central Greece,17.9,678,Hardware,11
+2025-08-08,Peloponnese,31.6,679,Hardware,140
+2025-03-24,Macedonia,21.0,680,Software,27
+2025-10-07,Crete,23.0,681,Software,10
+2025-10-16,Peloponnese,20.4,682,Software,33
+2025-05-26,Peloponnese,16.4,683,Software,29
+2025-09-18,Attica,71.8,684,Congestion,149
+2025-07-24,Attica,21.3,685,Hardware,61
+2025-06-02,Attica,22.0,686,Software,77
+2025-05-16,Attica,19.0,687,Software,51
+2025-10-11,Macedonia,32.9,688,Hardware,45
+2025-04-02,Central Greece,19.0,689,Hardware,4
+2025-07-03,Crete,25.0,690,Hardware,69
+2025-02-08,Central Greece,16.6,691,Software,34
+2025-05-28,Peloponnese,29.0,692,Software,58
+2025-12-09,Macedonia,25.6,693,Connectivity,149
+2025-08-13,Macedonia,24.8,694,Connectivity,126
+2025-11-11,Central Greece,26.8,695,Connectivity,11
+2025-07-15,Macedonia,17.9,696,Software,83
+2025-07-21,Peloponnese,24.0,697,Connectivity,62
+2025-01-20,Attica,19.5,698,Software,89
+2025-12-04,Macedonia,22.8,699,Hardware,77
+2025-05-13,Macedonia,27.5,700,Connectivity,40
+2025-08-31,Peloponnese,25.2,701,Software,38
+2025-12-18,Crete,26.5,702,Connectivity,99
+2025-01-08,Central Greece,21.6,703,Hardware,7
+2025-12-27,Peloponnese,22.5,704,Hardware,82
+2025-10-06,Macedonia,22.2,705,Software,116
+2025-12-10,Peloponnese,22.2,706,Software,154
+2025-11-06,Peloponnese,17.2,707,Software,55
+2025-02-25,Peloponnese,22.7,708,Hardware,21
+2025-02-13,Central Greece,22.9,709,Software,150
+2025-06-23,Central Greece,22.1,710,Software,116
+2025-06-24,Macedonia,18.1,711,Hardware,71
+2025-12-31,Central Greece,23.3,712,Software,67
+2025-09-17,Central Greece,20.7,713,Connectivity,21
+2025-01-13,Central Greece,21.9,714,Connectivity,16
+2025-04-30,Attica,31.8,715,Hardware,31
+2025-05-26,Peloponnese,16.4,716,Software,49
+2025-10-01,Attica,25.3,717,Connectivity,63
+2025-03-21,Central Greece,23.1,718,Hardware,37
+2025-05-20,Peloponnese,23.2,719,Hardware,68
+2025-07-28,Macedonia,32.9,720,Hardware,209
+2025-02-05,Central Greece,28.9,721,Hardware,65
+2025-11-24,Attica,25.0,722,Connectivity,45
+2025-03-21,Attica,23.9,723,Connectivity,13
+2025-03-30,Crete,21.6,724,Hardware,38
+2025-09-09,Central Greece,30.0,725,Hardware,39
+2025-01-16,Attica,18.6,726,Hardware,3
+2025-02-22,Crete,28.3,727,Connectivity,39
+2025-04-01,Crete,17.5,728,Hardware,56
+2025-12-30,Crete,21.3,729,Connectivity,27
+2025-05-24,Macedonia,19.4,730,Hardware,54
+2025-05-27,Crete,26.2,731,Hardware,54
+2025-10-09,Macedonia,23.0,732,Hardware,143
+2025-11-14,Macedonia,25.7,733,Software,38
+2025-06-20,Attica,28.9,734,Software,98
+2025-11-02,Crete,25.1,735,Hardware,180
+2025-10-06,Attica,21.3,736,Software,55
+2025-01-29,Peloponnese,22.5,737,Software,143
+2025-06-26,Crete,21.1,738,Software,52
+2025-08-07,Macedonia,27.9,739,Software,51
+2025-08-13,Macedonia,24.8,740,Hardware,79
+2025-03-21,Attica,23.9,741,Connectivity,26
+2025-07-29,Peloponnese,28.1,742,Connectivity,0
+2025-07-09,Macedonia,25.5,743,Hardware,43
+2025-06-28,Attica,26.6,744,Software,53
+2025-10-26,Macedonia,27.5,745,Software,46
+2025-10-29,Macedonia,26.6,746,Connectivity,29
+2025-11-14,Peloponnese,26.8,747,Hardware,16
+2025-08-23,Crete,24.2,748,Hardware,36
+2025-08-22,Macedonia,24.5,749,Hardware,16
+2025-04-24,Peloponnese,23.6,750,Software,50
+2025-08-01,Macedonia,26.9,751,Connectivity,69
+2025-01-22,Peloponnese,28.8,752,Software,43
+2025-12-10,Central Greece,20.8,753,Software,106
+2025-08-02,Attica,32.2,754,Connectivity,21
+2025-08-30,Crete,21.3,755,Hardware,55
+2025-07-06,Crete,17.9,756,Software,84
+2025-03-21,Macedonia,18.2,757,Software,117
+2025-09-07,Central Greece,21.7,758,Software,100
+2025-05-07,Peloponnese,26.4,759,Connectivity,92
+2025-08-20,Central Greece,25.2,760,Hardware,46
+2025-08-26,Central Greece,26.8,761,Connectivity,31
+2025-09-05,Peloponnese,30.6,762,Software,36
+2025-05-27,Macedonia,29.4,763,Software,57
+2025-02-16,Crete,28.1,764,Hardware,53
+2025-05-12,Macedonia,22.2,765,Hardware,14
+2025-05-31,Attica,27.0,766,Software,13
+2025-04-28,Macedonia,30.4,767,Hardware,52
+2025-07-26,Macedonia,21.2,768,Software,36
+2025-08-08,Macedonia,31.0,769,Hardware,55
+2025-07-10,Peloponnese,27.6,770,Hardware,80
+2025-04-09,Central Greece,19.8,771,Connectivity,8
+2025-07-02,Macedonia,27.5,772,Hardware,27
+2025-09-13,Central Greece,22.3,773,Software,92
+2025-09-08,Peloponnese,20.8,774,Software,22
+2025-11-05,Macedonia,24.6,775,Connectivity,170
+2025-08-28,Macedonia,23.8,776,Software,156
+2025-12-02,Central Greece,22.8,777,Connectivity,38
+2025-08-27,Central Greece,23.5,778,Hardware,93
+2025-02-03,Crete,23.1,779,Connectivity,112
+2025-10-11,Central Greece,25.3,780,Hardware,32
+2025-07-09,Attica,28.2,781,Hardware,59
+2025-06-08,Crete,26.6,782,Hardware,72
+2025-05-07,Peloponnese,26.4,783,Connectivity,49
+2025-09-01,Macedonia,23.6,784,Hardware,96
+2025-11-05,Attica,26.4,785,Connectivity,38
+2025-01-06,Peloponnese,27.5,786,Hardware,84
+2025-08-26,Peloponnese,26.0,787,Connectivity,55
+2025-10-17,Attica,20.3,788,Software,79
+2025-03-09,Peloponnese,19.4,789,Software,42
+2025-12-01,Central Greece,25.0,790,Software,25
+2025-10-31,Crete,24.8,791,Connectivity,24
+2025-10-05,Peloponnese,25.0,792,Software,45
+2025-10-01,Attica,25.3,793,Connectivity,143
+2025-04-10,Crete,21.3,794,Hardware,23
+2025-12-03,Attica,26.5,795,Connectivity,94
+2025-04-13,Attica,29.5,796,Connectivity,144
+2025-09-28,Attica,19.1,797,Hardware,82
+2025-02-13,Central Greece,22.9,798,Connectivity,125
+2025-09-22,Crete,26.6,799,Software,76
+2025-08-20,Attica,22.9,800,Connectivity,139
+2025-08-07,Peloponnese,24.8,801,Hardware,4
+2025-09-13,Attica,76.1,802,Congestion,153
+2025-10-15,Peloponnese,20.2,803,Software,26
+2025-12-29,Attica,29.3,804,Connectivity,55
+2025-03-30,Crete,21.6,805,Connectivity,114
+2025-06-25,Attica,21.1,806,Software,16
+2025-08-30,Attica,28.5,807,Hardware,42
+2025-02-03,Central Greece,32.5,808,Software,46
+2025-01-19,Attica,26.4,809,Connectivity,37
+2025-05-23,Peloponnese,22.0,810,Hardware,85
+2025-11-07,Crete,24.4,811,Software,48
+2025-01-08,Peloponnese,30.5,812,Connectivity,21
+2025-08-18,Crete,21.0,813,Connectivity,24
+2025-10-22,Crete,21.2,814,Software,55
+2025-02-04,Macedonia,31.7,815,Hardware,66
+2025-05-11,Macedonia,22.0,816,Connectivity,21
+2025-05-31,Peloponnese,27.1,817,Connectivity,53
+2025-09-06,Peloponnese,26.5,818,Software,13
+2025-11-29,Central Greece,25.8,819,Connectivity,47
+2025-08-05,Central Greece,17.6,820,Software,20
+2025-12-03,Peloponnese,27.0,821,Hardware,1
+2025-04-06,Attica,15.0,822,Hardware,107
+2025-04-02,Attica,26.1,823,Hardware,24
+2025-06-15,Peloponnese,24.1,824,Hardware,112
+2025-06-28,Crete,28.1,825,Software,39
+2025-10-04,Crete,28.0,826,Connectivity,40
+2025-07-24,Crete,28.8,827,Connectivity,57
+2025-03-19,Central Greece,24.9,828,Software,11
+2025-03-11,Macedonia,26.3,829,Hardware,26
+2025-02-07,Crete,27.4,830,Connectivity,113
+2025-04-11,Crete,31.3,831,Connectivity,19
+2025-08-31,Crete,24.2,832,Connectivity,58
+2025-11-03,Central Greece,22.2,833,Hardware,26
+2025-10-06,Macedonia,22.2,834,Software,44
+2025-10-14,Macedonia,27.7,835,Connectivity,77
+2025-06-14,Peloponnese,19.1,836,Software,11
+2025-07-05,Peloponnese,17.4,837,Hardware,109
+2025-07-06,Peloponnese,25.3,838,Hardware,47
+2025-08-17,Attica,24.7,839,Hardware,73
+2025-01-27,Peloponnese,20.9,840,Hardware,41
+2025-01-12,Macedonia,27.9,841,Hardware,80
+2025-11-12,Crete,22.6,842,Hardware,75
+2025-05-17,Crete,27.5,843,Hardware,87
+2025-05-15,Central Greece,28.2,844,Software,69
+2025-02-04,Macedonia,31.7,845,Hardware,72
+2025-06-12,Crete,30.5,846,Connectivity,172
+2025-08-23,Macedonia,30.5,847,Software,38
+2025-01-16,Crete,28.7,848,Connectivity,72
+2025-06-27,Attica,29.9,849,Software,81
+2025-09-05,Central Greece,28.2,850,Connectivity,35
+2025-02-10,Macedonia,26.1,851,Connectivity,17
+2025-06-02,Peloponnese,34.6,852,Software,94
+2025-09-08,Macedonia,19.5,853,Connectivity,75
+2025-12-06,Crete,29.7,854,Hardware,196
+2025-09-08,Attica,23.0,855,Connectivity,31
+2025-12-03,Macedonia,21.4,856,Connectivity,10
+2025-11-08,Attica,24.6,857,Software,52
+2025-10-20,Crete,25.4,858,Connectivity,23
+2025-10-13,Attica,23.7,859,Connectivity,49
+2025-01-10,Central Greece,18.6,860,Hardware,81
+2025-09-09,Central Greece,30.0,861,Hardware,79
+2025-09-23,Peloponnese,26.9,862,Connectivity,31
+2025-11-06,Crete,20.2,863,Software,66
+2025-08-22,Central Greece,29.7,864,Connectivity,31
+2025-10-15,Peloponnese,20.2,865,Software,19
+2025-11-04,Central Greece,22.9,866,Software,23
+2025-10-07,Central Greece,30.2,867,Connectivity,46
+2025-11-14,Crete,21.9,868,Software,126
+2025-09-14,Macedonia,20.3,869,Hardware,122
+2025-05-12,Attica,19.8,870,Connectivity,56
+2025-04-05,Attica,23.0,871,Software,127
+2025-07-14,Attica,22.0,872,Hardware,34
+2025-07-27,Attica,23.2,873,Software,154
+2025-09-28,Peloponnese,25.0,874,Connectivity,35
+2025-05-28,Attica,28.7,875,Software,33
+2025-06-06,Peloponnese,20.3,876,Connectivity,72
+2025-07-13,Macedonia,29.6,877,Software,8
+2025-03-13,Macedonia,23.5,878,Software,14
+2025-07-14,Central Greece,17.1,879,Connectivity,83
+2025-10-14,Central Greece,24.7,880,Connectivity,12
+2025-05-14,Macedonia,20.9,881,Hardware,137
+2025-03-16,Macedonia,24.8,882,Software,26
+2025-07-26,Central Greece,24.9,883,Connectivity,57
+2025-08-18,Attica,15.9,884,Hardware,60
+2025-10-02,Central Greece,25.3,885,Software,16
+2025-05-16,Attica,19.0,886,Software,76
+2025-01-18,Crete,28.9,887,Hardware,5
+2025-12-01,Central Greece,25.0,888,Connectivity,68
+2025-05-20,Macedonia,28.6,889,Software,59
+2025-09-25,Crete,27.5,890,Software,93
+2025-08-29,Central Greece,27.3,891,Connectivity,20
+2025-04-18,Crete,18.3,892,Software,17
+2025-05-27,Central Greece,25.5,893,Connectivity,42
+2025-06-23,Peloponnese,29.0,894,Software,56
+2025-01-09,Attica,24.4,895,Hardware,5
+2025-05-28,Crete,20.8,896,Connectivity,26
+2025-12-12,Macedonia,22.6,897,Software,37
+2025-04-11,Central Greece,25.3,898,Software,28
+2025-07-11,Peloponnese,26.8,899,Hardware,30
+2025-08-22,Peloponnese,19.9,900,Hardware,52
+2025-09-02,Crete,22.1,901,Connectivity,37
+2025-07-05,Peloponnese,17.4,902,Hardware,137
+2025-12-16,Macedonia,20.0,903,Software,69
+2025-04-03,Attica,29.3,904,Software,77
+2025-05-27,Central Greece,25.5,905,Software,85
+2025-05-31,Central Greece,20.7,906,Connectivity,77
+2025-07-04,Crete,25.9,907,Hardware,24
+2025-07-01,Peloponnese,24.7,908,Connectivity,36
+2025-11-13,Central Greece,20.5,909,Hardware,84
+2025-11-11,Attica,29.9,910,Connectivity,15
+2025-09-13,Central Greece,22.3,911,Hardware,10
+2025-03-19,Crete,26.4,912,Connectivity,42
+2025-11-20,Macedonia,24.3,913,Software,136
+2025-06-26,Macedonia,26.5,914,Software,25
+2025-02-21,Attica,22.8,915,Hardware,71
+2025-05-22,Peloponnese,16.1,916,Hardware,94
+2025-03-31,Crete,27.2,917,Software,44
+2025-01-02,Crete,22.6,918,Software,20
+2025-06-14,Peloponnese,19.1,919,Hardware,55
+2025-06-09,Macedonia,19.1,920,Connectivity,22
+2025-09-11,Attica,75.8,921,Congestion,134
+2025-09-12,Crete,20.6,922,Software,42
+2025-06-25,Central Greece,26.0,923,Connectivity,35
+2025-07-25,Peloponnese,20.6,924,Software,44
+2025-08-17,Macedonia,19.8,925,Connectivity,138
+2025-07-23,Attica,22.0,926,Hardware,63
+2025-12-31,Crete,23.3,927,Connectivity,101
+2025-03-16,Peloponnese,17.4,928,Software,28
+2025-08-06,Peloponnese,26.6,929,Connectivity,16
+2025-01-30,Attica,26.4,930,Hardware,100
+2025-02-14,Peloponnese,29.4,931,Software,40
+2025-09-10,Macedonia,23.0,932,Connectivity,56
+2025-02-05,Central Greece,28.9,933,Hardware,30
+2025-12-27,Macedonia,27.6,934,Connectivity,50
+2025-06-20,Macedonia,21.2,935,Software,41
+2025-09-19,Attica,67.9,936,Congestion,170
+2025-01-13,Macedonia,20.4,937,Software,16
+2025-09-06,Attica,25.2,938,Software,47
+2025-06-15,Central Greece,36.9,939,Connectivity,22
+2025-06-08,Crete,26.6,940,Software,115
+2025-05-18,Peloponnese,21.9,941,Hardware,46
+2025-10-24,Crete,23.6,942,Connectivity,31
+2025-11-23,Peloponnese,26.7,943,Connectivity,190
+2025-01-21,Crete,21.5,944,Software,28
+2025-08-13,Macedonia,24.8,945,Hardware,20
+2025-04-13,Attica,29.5,946,Connectivity,106
+2025-03-18,Crete,26.2,947,Hardware,32
+2025-03-22,Crete,22.6,948,Software,53
+2025-06-14,Macedonia,26.0,949,Hardware,54
+2025-04-14,Macedonia,31.3,950,Hardware,48
+2025-04-06,Attica,15.0,951,Hardware,122
+2025-05-22,Peloponnese,16.1,952,Connectivity,14
+2025-11-30,Peloponnese,19.7,953,Connectivity,25
+2025-06-04,Attica,24.5,954,Hardware,54
+2025-10-20,Attica,25.2,955,Software,5
+2025-07-29,Central Greece,28.1,956,Hardware,71
+2025-07-19,Central Greece,18.5,957,Hardware,67
+2025-11-14,Peloponnese,26.8,958,Software,59
+2025-05-16,Central Greece,24.7,959,Software,50
+2025-05-23,Peloponnese,22.0,960,Connectivity,39
+2025-10-24,Central Greece,25.4,961,Software,93
+2025-01-17,Macedonia,29.9,962,Software,23
+2025-08-22,Peloponnese,19.9,963,Connectivity,25
+2025-08-10,Peloponnese,22.6,964,Software,27
+2025-08-09,Central Greece,23.2,965,Software,64
+2025-04-02,Central Greece,19.0,966,Software,33
+2025-01-01,Attica,29.0,967,Connectivity,49
+2025-01-11,Attica,21.9,968,Software,35
+2025-05-17,Crete,27.5,969,Software,50
+2025-05-24,Central Greece,21.6,970,Software,83
+2025-12-26,Attica,20.0,971,Connectivity,29
+2025-10-21,Crete,25.4,972,Connectivity,27
+2025-03-31,Peloponnese,23.9,973,Hardware,180
+2025-06-26,Attica,22.9,974,Hardware,32
+2025-04-08,Macedonia,17.5,975,Software,35
+2025-12-31,Peloponnese,25.2,976,Software,36
+2025-01-07,Peloponnese,22.6,977,Hardware,32
+2025-10-02,Central Greece,25.3,978,Connectivity,99
+2025-01-19,Crete,25.5,979,Hardware,43
+2025-08-08,Attica,32.0,980,Connectivity,21
+2025-11-11,Crete,33.3,981,Software,51
+2025-01-31,Peloponnese,25.3,982,Hardware,101
+2025-02-19,Crete,25.6,983,Connectivity,60
+2025-05-15,Peloponnese,28.9,984,Hardware,74
+2025-03-29,Macedonia,23.5,985,Software,14
+2025-01-24,Macedonia,25.1,986,Software,32
+2025-06-04,Attica,24.5,987,Hardware,50
+2025-09-23,Crete,30.4,988,Connectivity,25
+2025-02-23,Macedonia,27.9,989,Connectivity,61
+2025-08-04,Macedonia,28.9,990,Connectivity,38
+2025-02-17,Attica,18.8,991,Software,46
+2025-03-19,Peloponnese,21.9,992,Software,24
+2025-07-17,Crete,28.1,993,Connectivity,40
+2025-12-18,Macedonia,21.3,994,Hardware,47
+2025-06-02,Macedonia,18.4,995,Hardware,52
+2025-03-22,Attica,24.2,996,Hardware,83
+2025-05-05,Peloponnese,30.3,997,Hardware,49
+2025-06-03,Central Greece,27.3,998,Hardware,8
+2025-09-23,Central Greece,22.2,999,Hardware,84
+2025-07-03,Peloponnese,20.4,1000,Connectivity,182

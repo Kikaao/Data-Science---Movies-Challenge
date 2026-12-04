@@ -1,0 +1,6 @@
+region,churn_target_pct,availability_target_pct,margin_target_pct
+Attica,8,99.5,35
+Central Greece,8,99.5,35
+Macedonia,8,99.5,35
+Peloponnese,8,99.5,35
+Crete,8,99.5,35
