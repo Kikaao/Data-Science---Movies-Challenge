@@ -34,24 +34,24 @@ Explore `movies.csv` (63,000 movies) and find insights that could help decisions
 **Submit:** report -> Turnitin, notebook -> iLearn, presentation -> iLearn.
 
 ## What you need installed
-- **Python 3.11 or newer** (https://www.python.org/downloads/)
+- **uv** (https://docs.astral.sh/uv/), it installs Python 3.12 or newer for you if needed
 - **Git** (https://git-scm.com/downloads)
 - A GitHub account with access to this repo
 - An editor: VS Code, or just Jupyter in the browser
 
 ## Setup (PowerShell, from the project folder)
 ```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-jupyter notebook
+uv sync
+uv run jupyter notebook
 ```
-Open a notebook from `notebooks/` and run it top to bottom.
+`uv sync` creates `.venv` and installs everything from `pyproject.toml`. Open a notebook from `notebooks/` and run it top to bottom.
+To add a package: `uv add packagename` (tell the group first).
 
 ## Folders
 - `data/raw/` - movies.csv, movies.xlsx, variable descriptions (never edit by hand)
 - `data/processed/` - cleaned data written by the notebooks (not committed, rebuild by running them)
 - `docs/` - the handout
+- `Class code/` - code from the weeks of the course, our reference (see "Class code as reference")
 - `notebooks/` - one notebook per person, merged into a final one
 - `report/` - report drafts; figures in `report/figures/`
 - `presentation/` - slides and script
@@ -68,6 +68,9 @@ Open a notebook from `notebooks/` and run it top to bottom.
 - Missing: genres 483, companies 6,130, countries 2,141, languages 954. Missingness is not random.
 - Titles repeat for different films. Always use `id` as the key.
 - Keep revenue, profit/ROI, rating and popularity as separate ideas. Associations are not causes.
+
+## Class code as reference
+The folder `Class code/` has the code from the weeks of the course. We follow the same way of working in our own notebooks: small numbered steps with short comments, the 8-step cleaning workflow (week 5), named tests with their assumptions checked (weeks 2 and 4), flagged rows kept in a separate file (week 3), and the story "what happened -> when and where -> why -> what should we do" (week 7). When you write code, look at the matching week first and copy its style. Don't edit the files in `Class code/`.
 
 ## Teamwork
 See `CONTRIBUTING.md` for the git workflow and `TASKS.md` for who does what.
