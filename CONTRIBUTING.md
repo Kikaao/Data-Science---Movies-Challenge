@@ -19,11 +19,11 @@
 - Say in the group chat when you merge something big.
 
 ## Files
-- Don't edit anything in `data/`. Do cleaning in code, so it can be reproduced.
+- Don't edit anything in `data/raw/`. Do cleaning in code, so it can be reproduced.
 - Notebooks go in `notebooks/` named `name_topic.ipynb`. Work in your own notebook so we don't clash.
 - Before committing a notebook, restart the kernel and run all cells top to bottom.
 - Figures for the report go in `report/figures/`.
-- Use relative paths (`../data/movies.csv`) so notebooks run on every machine.
+- Use relative paths (`../data/raw/movies.csv`) so notebooks run on every machine.
 - Only change what your task needs. Don't reformat or refactor other people's notebooks.
 - Keep code simple and readable, and explain each choice in a markdown cell. Everyone must be able to explain their own code.
 - Don't add new packages to `requirements.txt` without telling the group.

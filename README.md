@@ -49,7 +49,8 @@ jupyter notebook
 Open a notebook from `notebooks/` and run it top to bottom.
 
 ## Folders
-- `data/` - movies.csv, movies.xlsx, variable descriptions (raw, never edit by hand)
+- `data/raw/` - movies.csv, movies.xlsx, variable descriptions (never edit by hand)
+- `data/processed/` - cleaned data written by the notebooks (not committed, rebuild by running them)
 - `docs/` - the handout
 - `notebooks/` - one notebook per person, merged into a final one
 - `report/` - report drafts; figures in `report/figures/`
