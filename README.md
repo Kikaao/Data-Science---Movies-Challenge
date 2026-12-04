@@ -1,7 +1,7 @@
 # Movies challenge (CCS3522 Data Science)
 
 Group project, 70% of the module mark.
-Team: Stamatis, Kostas, Argyris, Giota. Deadline: TBD (Week RA12).
+Team: Stamatis, Kostas, Argyris, Giota. Deadline: 20/1/27 (Week RA12).
 Full handout: `docs/Coursework handout -2026-27.pdf`.
 
 ## What the project asks
@@ -35,8 +35,6 @@ Explore `movies.csv` (63,000 movies) and find insights that could help decisions
 
 ## What you need installed
 - **uv** (https://docs.astral.sh/uv/), it installs Python 3.12 or newer for you if needed
-- **Git** (https://git-scm.com/downloads)
-- A GitHub account with access to this repo
 - An editor: VS Code, or just Jupyter in the browser
 
 ## Setup (PowerShell, from the project folder)
