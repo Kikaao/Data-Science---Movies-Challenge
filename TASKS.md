@@ -5,7 +5,7 @@ Status: todo / doing / review / done
 | Task | Owner | Status | Due |
 |---|---|---|---|
 | Agree on our 3 research questions | all | todo | TBD |
-| Data cleaning + sensitivity check | TBD | todo | TBD |
+| Data cleaning + sensitivity check | Kikaao | review | TBD |
 | Analysis: question 1 | TBD | todo | TBD |
 | Analysis: question 2 | TBD | todo | TBD |
 | Analysis: question 3 | TBD | todo | TBD |

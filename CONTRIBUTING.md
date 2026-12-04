@@ -26,7 +26,7 @@
 - Use relative paths (`../data/raw/movies.csv`) so notebooks run on every machine.
 - Only change what your task needs. Don't reformat or refactor other people's notebooks.
 - Keep code simple and readable, and explain each choice in a markdown cell. Everyone must be able to explain their own code.
-- Don't add new packages to `requirements.txt` without telling the group.
+- Don't add new packages (`uv add`) without telling the group.
 - Don't commit passwords, keys or tokens.
 - If something is unclear, ask in the chat instead of guessing.
 
