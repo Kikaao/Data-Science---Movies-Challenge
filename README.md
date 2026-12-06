@@ -60,7 +60,7 @@ To add a package: `uv add packagename` (tell the group first).
 - Some budgets are clearly wrong (209 under $1,000, e.g. $1 with $17M revenue), giving absurd ROI. Use medians/log scale, and test with and without them (sensitivity check).
 - `popularity` is a recent snapshot: 2023 films average ~86, others ~8-9. Very skewed, so use log. Don't compare across years naively.
 - `vote_average` is unreliable with few votes (all rows have at least 14 votes). Set a minimum `vote_count` before ranking.
-- `release_date` is `dd/mm/yyyy`, but ~270 pre-1900 dates are `yyyy-mm-dd`: parse with `format='mixed', dayfirst=True`. 27 are missing. 1 January is often a placeholder. 2023 is a partial year.
+- `release_date` is `dd/mm/yyyy`, but 272 pre-1900 dates are `yyyy-mm-dd`: parse each format explicitly (`'%d/%m/%Y'`, then `'%Y-%m-%d'` for the rest), because `format='mixed', dayfirst=True` swaps day and month in 72 of the old dates. 27 are missing. 1 January is often a placeholder. 2023 is a partial year.
 - `runtime`: 713 zeros, many shorts (<40 min), a few over 600 min. Decide a feature-length filter and say why.
 - `genres`, `production_companies`, `production_countries`, `spoken_languages` hold comma-separated lists. Split and explode them (groups overlap). Companies have ~37,000 unique values, so use the top ones.
 - Missing: genres 483, companies 6,130, countries 2,141, languages 954. Missingness is not random.
