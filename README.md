@@ -55,9 +55,9 @@ To add a package: `uv add packagename` (tell the group first).
 - `presentation/` - slides and script
 
 ## Data notes (movies.csv, 63,000 rows, all status = Released)
-- `budget` is 0 for ~78% of rows and `revenue` is 0 for ~80%: zero means **unknown**, not zero. Only ~8,700 rows have both.
+- `budget` is 0 for ~78% of rows and `revenue` is 0 for ~80%: zero means **no recorded figure**, not a real zero (streaming releases such as "Enola Holmes" had no box office at all). Only ~8,700 rows have both.
   Those rows are mostly English-language, 1980-2019, bigger films, so results are not about all movies.
-- Some budgets are clearly wrong (209 under $1,000, e.g. $1 with $17M revenue), giving absurd ROI. Use medians/log scale, and test with and without them (sensitivity check).
+- Some budgets are clearly wrong (209 under $1,000, e.g. $11 with $17M revenue), giving absurd ROI. Use medians/log scale, and test with and without them (sensitivity check).
 - `popularity` is a recent snapshot: 2023 films average ~86, others ~8-9. Very skewed, so use log. Don't compare across years naively.
 - `vote_average` is unreliable with few votes (all rows have at least 14 votes). Set a minimum `vote_count` before ranking.
 - `release_date` is `dd/mm/yyyy`, but 272 pre-1900 dates are `yyyy-mm-dd`: parse each format explicitly (`'%d/%m/%Y'`, then `'%Y-%m-%d'` for the rest), because `format='mixed', dayfirst=True` swaps day and month in 72 of the old dates. 27 are missing. 1 January is often a placeholder. 2023 is a partial year.
