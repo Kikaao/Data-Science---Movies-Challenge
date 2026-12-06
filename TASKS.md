@@ -6,7 +6,8 @@ Status: todo / doing / review / done
 |---|---|---|---|
 | Agree on our 3 research questions | all | todo | TBD |
 | Data cleaning + sensitivity check | Kikaao | review | TBD |
-| Analysis: question 1 | TBD | todo | TBD |
+| Cleaning fixes after review (dates, company names, money films, wording) | Kostas | done | - |
+| Analysis: question 1 (proposed: budget vs revenue and ROI) | Kostas | todo | TBD |
 | Analysis: question 2 | TBD | todo | TBD |
 | Analysis: question 3 | TBD | todo | TBD |
 | Merge into one notebook, run top to bottom | TBD | todo | TBD |
