@@ -8,7 +8,7 @@ Status: todo / doing / review / done
 | Data cleaning + sensitivity check | Kikaao | review | TBD |
 | Cleaning fixes after review (dates, company names, money films, wording) | Kostas | done | - |
 | Inflation-adjusted budget and revenue (CPI-U, pull request) | Kostas | review | TBD |
-| Analysis: question 1 (proposed: budget vs revenue and ROI) | Kostas | todo | TBD |
+| Analysis: question 1 (proposed: budget vs revenue and ROI) | Kostas | done | TBD |
 | Analysis: question 2 | TBD | todo | TBD |
 | Analysis: question 3 | TBD | todo | TBD |
 | Merge into one notebook, run top to bottom | TBD | todo | TBD |
