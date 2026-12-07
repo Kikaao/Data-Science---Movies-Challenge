@@ -49,7 +49,7 @@ To add a package: `uv add packagename` (tell the group first).
 - `data/raw/` - movies.csv, movies.xlsx, variable descriptions (never edit by hand)
 - `data/processed/` - cleaned data written by the notebooks (not committed, rebuild by running them)
 - `docs/` - the handout
-- `Class code/` - code from the weeks of the course, our reference (see "Class code as reference")
+- `Class Material/` - code from the weeks of the course, our reference (see "Class Material as reference")
 - `notebooks/` - one notebook per person, merged into a final one
 - `report/` - report drafts; figures in `report/figures/`
 - `presentation/` - slides and script
@@ -67,8 +67,8 @@ To add a package: `uv add packagename` (tell the group first).
 - Titles repeat for different films. Always use `id` as the key.
 - Keep revenue, profit/ROI, rating and popularity as separate ideas. Associations are not causes.
 
-## Class code as reference
-The folder `Class code/` has the code from the weeks of the course. We follow the same way of working in our own notebooks: small numbered steps with short comments, the 8-step cleaning workflow (week 5), named tests with their assumptions checked (weeks 2 and 4), flagged rows kept in a separate file (week 3), and the story "what happened -> when and where -> why -> what should we do" (week 7). When you write code, look at the matching week first and copy its style. Don't edit the files in `Class code/`.
+## Class Material as reference
+The folder `Class Material/` has the code from the weeks of the course. We follow the same way of working in our own notebooks: small numbered steps with short comments, the 8-step cleaning workflow (week 5), named tests with their assumptions checked (weeks 2 and 4), flagged rows kept in a separate file (week 3), and the story "what happened -> when and where -> why -> what should we do" (week 7). When you write code, look at the matching week first and copy its style. Don't edit the files in `Class Material/`.
 
 ## Teamwork
 See `CONTRIBUTING.md` for the git workflow and `TASKS.md` for who does what.
