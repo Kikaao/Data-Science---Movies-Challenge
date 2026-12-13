@@ -74,6 +74,8 @@ Revenue and ROI were scattered, so the data were log transformed and summarised 
 - **Answer:** yes, release month is linked to box-office results. Summer and December are the strong periods, and September is the weak one for almost every genre.
 - **Figure:** `q2_overall_by_month.png` (boxplots by month).
 
+Across all genres films that were released in the holiday seasons, June, July, December earned the highest median revenue from $70M to $80M and as expected the highest median ROI form 2.2 to 2.5. In the other hand September was the weakest month with a median revenue of $23M and ROI of 1.3, while it had the most released movies.
+
 ### Insight 2: Genres have different good months (~130 words). This is the core answer
 - **Evidence:**
   - Revenue differs by month in **9 of 12 genres**, and ROI in **6 of 12**, after Bonferroni with both tests agreeing.
@@ -82,6 +84,8 @@ Revenue and ROI were scattered, so the data were log transformed and summarised 
   - **Horror is the exception:** its ROI shows no month difference (p = 0.21), and its revenue result is not significant after the correction.
 - **Answer:** yes, some genres do better in certain months. Blockbuster genres in the summer, Drama and Romance at Christmas, and Horror is not tied to a month.
 - **Figure:** `q2_genre_month_heatmaps.png` (top two panels). This is the main figure of the section.
+
+Revenue differed by month in 9 of the 12 and ROI in 6 out of 12. Action, Adventure, Fantasy, Science Fiction and Family peaked in May to June, with roughly 2.5 to 3.3 there usual revenue and there best months made up for the worst since they earned around 7 times there worst. Drama and Romance follow a diferrent pattern with the peak month being the December, that made 2.1 to 2.4 there usual revenues. Family films saw a strong pressence in November. At the first glance Horror ROI seemed it had no difference between months. But if take a closer look in Octomber the Horror genre is the only one with an above average median revenue and it can be explain since its the halloween
 
 ### Insight 3: Part of the effect is *which* films come out when (~90 words)
 - **Evidence:**
