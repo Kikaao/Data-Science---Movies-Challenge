@@ -60,7 +60,7 @@ Afte a movie is finished the last decision that the producer still controlls is 
 
 The analysis took into consideration films that are 40 minutes or longer and films that were not realised in the first of January, since its the first of the year and it may has been autofilled. Revenue and ROI were analysed for 8.500 films with a realistic badget and revenue. Ratings were analysed for 26.500 movies with at least 50 votes. Since a film can belong to several genres, the data was split into one row per film and genre, so the genre groups overlap. A genre was tested only if every month contained at least 30 films, which left 12 genres for revenue and ROI and 18 for ratings.
 
-Revenue and ROI were scattered, so the data were log transformed and summarised with median. For each genre, the 12 months were compared using one-way or Welch's ANOVA. Kruskai-Wallis was used as a check. The Bonferroni correction was applied (p<0.0012) and the result was accepted only when both test were meaningful.
+Revenue and ROI were scattered, so the data were log transformed and summarised with median. For each genre, the 12 months were compared using one-way or Welch's ANOVA. Kruskai-Wallis was used as a check. The Bonferroni correction was applied (p<0.0012) and the result was accepted only when both test were meaningful. The Mann Whitney U test was used to compare each month with the remainder of the year, effect sizes epsilon squared was used to show the differences 
 ---
 
 ## 2.3 Findings (~380 words, 4 insights)
@@ -85,7 +85,7 @@ Across all genres films that were released in the holiday seasons, June, July, D
 - **Answer:** yes, some genres do better in certain months. Blockbuster genres in the summer, Drama and Romance at Christmas, and Horror is not tied to a month.
 - **Figure:** `q2_genre_month_heatmaps.png` (top two panels). This is the main figure of the section.
 
-Revenue differed by month in 9 of the 12 and ROI in 6 out of 12. Action, Adventure, Fantasy, Science Fiction and Family peaked in May to June, with roughly 2.5 to 3.3 there usual revenue and there best months made up for the worst since they earned around 7 times there worst. Drama and Romance follow a diferrent pattern with the peak month being the December, that made 2.1 to 2.4 there usual revenues. Family films saw a strong pressence in November. At the first glance Horror ROI seemed it had no difference between months. But if take a closer look in Octomber the Horror genre is the only one with an above average median revenue and it can be explain since its the halloween
+Revenue differed by month in 9 of the 12 and ROI in 6 out of 12 genres. Action, Adventure, Science Fiction and Family peaked in May to June, with roughly 2.4 to 3.3 there usual revenue and there best months made up for the worst since they earned around 6-8 times there worst. Drama and Romance follow a diferrent pattern with the peak month being the December, that made 2.0 to 2.4 there usual revenues.   At the first glance Horror ROI seemed it had no difference between months. But if take a closer look in Octomber the Horror genre is the only one with an above average median revenue and it can be explain since its the halloween
 
 ### Insight 3: Part of the effect is *which* films come out when (~90 words)
 - **Evidence:**
@@ -93,6 +93,8 @@ Revenue differed by month in 9 of the 12 and ROI in 6 out of 12. Action, Adventu
   - Chi-square: genre and month are associated (p < 0.001; the smallest expected count is 25.9, so the test's assumption holds). Drama, Thriller, Mystery, Crime and History cluster in September-October, Horror in October, and the big genres in June-July.
 - **Answer:** the summer and December revenue peaks partly reflect studios releasing their biggest-budget films then. The month is not the only cause, so the result is an association.
 - **Figure:** `q2_release_share.png`. Optional, use it if there is space.
+
+The months with the bigger revenue were also months with the biggest films, the median budget was 38M$ in December and 30M$ in June, compared with 19M$ in September. ROI differences between the worst and the best months was 2 times bigger and smaller than the revenue gap. Chi square test showed that release month and genre are connected. But if we analyze Cramer's V, it can be spotted that the connection is weak and it can be explained since the studios decides when to release there biggest "hits".
 
 ### Insight 4: Ratings barely depend on the month (~70 words)
 - **Evidence:**
@@ -102,6 +104,8 @@ Revenue differed by month in 9 of the 12 and ROI in 6 out of 12. Action, Adventu
   - With 200 or more votes, only 5 of 13 genres keep the same best month.
 - **Answer:** there is no reliable month pattern for ratings. The month affects money, not how much audiences like a film.
 - **Figure:** none, or the bottom panel of the heatmap figure.
+
+The release month made little to no differnce to the ratings only 4 out of 18 genres showed a difference of at most 0.5 points, and the month explained only about 0.5% of the differences in ratings.
 
 ---
 
@@ -122,6 +126,8 @@ Revenue differed by month in 9 of the 12 and ROI in 6 out of 12. Action, Adventu
 
 **Table:** a small version of the sensitivity table (scenario, significant genres, same best month).
 
+To make sure that the results didnt depend on the cleaning choices, the tests were repeated 4 times, with each time with a different choice changed. Keeping the 1 Janurary changed nothing. Requiring at minimum 50 films per month left the analysis with fewer genres overall, but every genre kept its best month. Using the revenue without the adjastment still kept 10 out of 12 genre have its best month. The only change that could change the analysis is using at least 200 votes, that just 5 out of 13 kept there best month and it can confirm that there isnt a reliable rating pattern
+
 ---
 
 ## 2.5 Recommendations (~80 words)
@@ -133,6 +139,8 @@ Revenue differed by month in 9 of the 12 and ROI in 6 out of 12. Action, Adventu
 - Don't pick the month to improve ratings.
 - Phrase these as "the data supports…", not "will cause…".
 
+For a studio planning the release of a movie, the analysis suggest 3 things. Action, Adventure, Science Fiction and Family films are best released in May or June. Drama and Romance do the best in December. September should be avoided for most genres. Horror has more balanced months, so Horror films can be realised when bigger hits are waiting for the right time.
+
 ---
 
 ## 2.6 Limitations (~70 words)
@@ -143,6 +151,8 @@ Revenue differed by month in 9 of the 12 and ROI in 6 out of 12. Action, Adventu
 - Revenue is box office, not profit (marketing costs and cinema share are missing).
 - Ratings are a snapshot from today, not from the release date.
 - Not tested: whether the pattern changed over the decades.
+
+The date that the film is released is not random, studios publish there biggest, more expensive films in the summer and December. So partly a good month is effected by the decision of the studios. The revenue and ROI only covers limited films since there is about 15% of the movies drom 1980 to 2019. Finally each film has only one release date, but often a film has many release dates in different countries.
 
 ---
 
