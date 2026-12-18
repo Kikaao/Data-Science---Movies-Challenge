@@ -105,7 +105,7 @@ The months with the bigger revenue were also months with the biggest films, the 
 - **Answer:** there is no reliable month pattern for ratings. The month affects money, not how much audiences like a film.
 - **Figure:** none, or the bottom panel of the heatmap figure.
 
-The release month made little to no difference to the ratings: only 4 out of 18 genres showed a difference of at most 0.5 points, and the month explained only about 0.5% of the differences in ratings.
+The release month made little to no difference to the ratings, only 4 out of 18 genres showed a difference of at most 0.5 points and there was less than 1% of differences in ratings.
 
 ---
 
