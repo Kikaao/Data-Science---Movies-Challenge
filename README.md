@@ -51,7 +51,7 @@ To add a package: `uv add packagename` (tell the group first).
 - `data/processed/` - cleaned data written by the notebooks (not committed, rebuild by running them)
 - `docs/` - the handout
 - `Class Material/` - code from the weeks of the course, our reference (see "Class Material as reference")
-- `notebooks/` - one notebook per person, merged into a final one
+- `notebooks/` - one notebook per person, merged into `movies_challenge.ipynb`, the one we submit
 - `report/` - report drafts; figures in `report/figures/`
 - `presentation/` - slides and script
 
