@@ -1,7 +1,7 @@
 # Movies challenge (CCS3522 Data Science)
 
 Group project, 70% of the module mark.
-Team: Stamatis, Kostas, Argyris, Giota. Deadline: 20/1/27 (Week RA12).
+Team: Argyris Papoutsogiannopoulos (CSY24079), Stamatis Kaxiris (CSY23127), Konstantinos Plassaras (CSY24080), Yiota Kassi (CSY24121). Deadline: 20/1/27 (Week RA12).
 Full handout: `docs/Coursework handout -2026-27.pdf`.
 
 ## What the project asks

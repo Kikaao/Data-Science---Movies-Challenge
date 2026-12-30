@@ -2,7 +2,12 @@
 
 CCS3522 Data Science, Assessment 1: Movies challenge
 
-Group: [names and student IDs]
+Group members
+
+- Argyris Papoutsogiannopoulos, CSY24079
+- Stamatis Kaxiris, CSY23127
+- Konstantinos Plassaras, CSY24080
+- Yiota Kassi, CSY24121
 
 ## Summary
 
@@ -201,6 +206,10 @@ Finally, all results are associations. Studios choose the budget, the genre and 
 We asked three questions about film production and found the same lesson in each. The success rate of cheap films describes mainly the films whose revenue was recorded, and the missing ones could change it completely. The best release month of all films is not the best month of every genre. The general link between ratings and return hides genres in which a good film often loses money and a weak one often earns it.
 
 For a producer, the practical message is to ask what a figure leaves out before using it. For further work, the most useful step would be to look up the missing revenues for a random sample of the 2,055 unrecorded films under \$5M. A few hundred verified figures would narrow the range in question 1 more than any statistical method applied to the present data.
+
+## Use of generative AI
+
+All four group members used Claude (Anthropic) to help with the analysis code, the report outline and text, and the presentation slides and script. The team then met online and checked the work together. We remain responsible for the accuracy of all content.
 
 ## References
 

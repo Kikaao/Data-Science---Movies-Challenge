@@ -1,5 +1,7 @@
 # Presentation script
 
+Group: Argyris Papoutsogiannopoulos (CSY24079), Stamatis Kaxiris (CSY23127), Konstantinos Plassaras (CSY24080), Yiota Kassi (CSY24121).
+
 The script goes with `slides.pptx`, and the same text is in the speaker notes. At a calm pace of about 130 words per minute it takes about 13 minutes. The limit is 10 to 15 minutes.
 
 | Part | Slides | Words | Time | Presenter |
@@ -8,7 +10,7 @@ The script goes with `slides.pptx`, and the same text is in the speaker notes. A
 | Question 1: cheap films | 6-8 | 356 | 2:45 | |
 | Question 2: release month | 9-11 | 321 | 2:30 | |
 | Question 3: audience and box office | 12-13 | 258 | 2:00 | |
-| Recommendations and closing | 14-15 | 214 | 1:40 | |
+| Recommendations and closing | 14-15 | 264 | 2:00 | |
 
 ## Slide 1. What the averages hide
 
@@ -109,5 +111,7 @@ Fourth, do not let the expected reception decide the budget. Good ratings did no
 ## Slide 15. Before you use an average, ask what it leaves out
 
 These results have limits. Revenue here means cinema tickets, without streaming or television. The ratings come from the users of one website. We also describe what happened together, and we cannot say what caused it. The best next step would be to look up the real revenue of a few hundred missing cheap films, chosen at random.
+
+A note on tools. All four of us used Claude, an AI tool, to help with the analysis code, the report outline and text, and these slides and script. We then met as a team and checked the work together. We remain responsible for the accuracy of all of it.
 
 We started with a picture of empty squares. If you remember one thing from this presentation, let it be those squares. Before you use an average, ask what it leaves out. Thank you for watching.

@@ -1,6 +1,6 @@
 # Tasks
 
-Status: todo / doing / review / done
+Status: later / doing / review / done
 
 | Task | Owner | Status | Due |
 |---|---|---|---|
@@ -15,10 +15,10 @@ Status: todo / doing / review / done
 | Merge into one notebook, run top to bottom | Kostas | review | TBD |
 | Report draft (2,000-4,000 words) | Kostas | review | TBD |
 | Report references + formatting | Kostas | review | TBD |
-| Names and student IDs on the first page of the report | all | todo | TBD |
+| Names and student IDs on the first page of the report | all | done | TBD |
 | Presentation: slides and script | Kostas | review | TBD |
-| Presentation: choose who presents each part (table in `presentation/script.md`) | all | todo | TBD |
-| Presentation: recording (10-15 minutes) | all | todo | TBD |
-| Final check, submit (Turnitin + iLearn) | all | todo | TBD |
+| Presentation: choose who presents each part (table in `presentation/script.md`) | all | later | TBD |
+| Presentation: recording (10-15 minutes) | all | later | TBD |
+| Final check, submit (Turnitin + iLearn) | all | later | TBD |
 
-Question 1 is due on 20/12 as a precaution. The handout only says "Week RA12" for the submission, so the 20/1/27 in the README is not confirmed, and finishing early covers us if that date turns out to be wrong.
+Question 1 was due on 20/12 as a precaution. The submission deadline is 20/1/27.
